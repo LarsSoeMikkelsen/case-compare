@@ -1,0 +1,415 @@
+{
+  "note": "Dimensions in mm as W (left-right), H (up), D (front-back) in the listed placement. Volume is computed from the box unless 'specL' is given (manufacturer's own figure). 'src' are the pages the numbers came from; 'check' marks values that sources disagreed on.",
+  "cases": [
+    {
+      "id": "a4-h2o",
+      "name": "Lian Li A4-H2O",
+      "maker": "Lian Li / Dan Cases",
+      "ref": true,
+      "color": "#9aa4b2",
+      "specL": 11,
+      "gpuMax": 322,
+      "cooler": "AIO 240 mm / 55 mm air",
+      "psu": "SFX / SFX-L",
+      "orientations": [
+        {
+          "id": "stand",
+          "label": "Standing",
+          "w": 140,
+          "h": 244,
+          "d": 326
+        }
+      ],
+      "notes": "Your current case. Sandwich layout, GPU riser included.",
+      "src": [
+        "https://lian-li.com/product/a4h2o/",
+        "https://www.vortez.net/news_story/lian_li_partners_with_dan_cases_to_launch_the_a4_h2o_sff_case.html"
+      ]
+    },
+    {
+      "id": "fractal-terra",
+      "name": "Fractal Design Terra",
+      "maker": "Fractal Design",
+      "color": "#c9b79c",
+      "gpuMax": null,
+      "cooler": null,
+      "psu": "SFX / SFX-L",
+      "orientations": [
+        {
+          "id": "stand",
+          "label": "Standing",
+          "w": 153,
+          "h": 218,
+          "d": 343
+        }
+      ],
+      "notes": "Slightly larger than the A4-H2O. One comparison site lists 10.4 L, but the published dimensions multiply to ~11.4 L; the page uses the box.",
+      "check": "volume",
+      "src": [
+        "https://www.pcgamesn.com/fractal-design/terra-review"
+      ]
+    },
+    {
+      "id": "ncase-m1",
+      "name": "NCASE M1 v6.1",
+      "maker": "NCASE",
+      "color": "#2f2f33",
+      "specL": 12.7,
+      "gpuMax": null,
+      "cooler": null,
+      "psu": "SFX / SFX-L",
+      "orientations": [
+        {
+          "id": "stand",
+          "label": "Standing",
+          "w": 160.6,
+          "h": 241.7,
+          "d": 328
+        }
+      ],
+      "notes": "Discontinued. Dimensions exclude feet and protrusions (338 x 160.6 x 255.5 mm with them).",
+      "src": [
+        "https://ncased.com/pages/specs-m1classic"
+      ]
+    },
+    {
+      "id": "fractal-ridge",
+      "name": "Fractal Design Ridge",
+      "maker": "Fractal Design",
+      "color": "#d8d4cc",
+      "specL": 12.6,
+      "gpuMax": 335,
+      "cooler": "70 mm",
+      "psu": "SFX / SFX-L",
+      "orientations": [
+        {
+          "id": "vertical",
+          "label": "Vertical",
+          "w": 95,
+          "h": 375,
+          "d": 355
+        },
+        {
+          "id": "horizontal",
+          "label": "Horizontal",
+          "w": 375,
+          "h": 95,
+          "d": 355
+        }
+      ],
+      "notes": "Both orientations supported by the feet. Sizes shown are without feet or stand (with them: 374 x 110 x 395 mm vertical).",
+      "src": [
+        "https://www.fractal-design.com/products/cases/ridge/ridge/white/",
+        "https://www.club386.com/fractal-design-mixes-sff-and-elegance-with-12-6-litre-ridge-chassis/"
+      ]
+    },
+    {
+      "id": "rvz03",
+      "name": "SilverStone Raven RVZ03",
+      "maker": "SilverStone",
+      "color": "#34363a",
+      "specL": 14,
+      "gpuMax": 330,
+      "cooler": "83 mm",
+      "psu": "ATX (max 150 mm)",
+      "orientations": [
+        {
+          "id": "horizontal",
+          "label": "Horizontal",
+          "w": 382,
+          "h": 105,
+          "d": 350
+        },
+        {
+          "id": "vertical",
+          "label": "Vertical",
+          "w": 105,
+          "h": 382,
+          "d": 350
+        }
+      ],
+      "notes": "Can lie flat or stand. Depth is 350 mm in most listings, 364 mm in one review.",
+      "check": "depth",
+      "src": [
+        "https://www.kitguru.net/components/cases/leo-waldock/silverstone-rvz03-argb-raven-mini-itx-case-review/",
+        "https://geizhals.de/1670184"
+      ]
+    },
+    {
+      "id": "meshlicious",
+      "name": "SSUPD Meshlicious",
+      "maker": "SSUPD",
+      "color": "#c9ccd1",
+      "specL": 14.67,
+      "gpuMax": 336,
+      "cooler": "170 mm (liquid / air)",
+      "psu": "SFX / SFX-L",
+      "orientations": [
+        {
+          "id": "stand",
+          "label": "Standing",
+          "w": 166.4,
+          "h": 360,
+          "d": 245
+        }
+      ],
+      "notes": "Width is 166.4 mm in listings and 166.5 mm in the manual.",
+      "src": [
+        "https://www.funkykit.com/news/pc-computers/ssupd-reinvents-the-itx-case-with-meshlicious/",
+        "https://www.manualslib.tech/en-gb/guide/1056600/ssupd-meshlicious-manual.html"
+      ]
+    },
+    {
+      "id": "q58",
+      "name": "Lian Li Q58",
+      "maker": "Lian Li",
+      "color": "#b9b9bd",
+      "specL": 14.5,
+      "gpuMax": 320,
+      "cooler": "AIO 240 mm",
+      "psu": "SFX / SFX-L",
+      "orientations": [
+        {
+          "id": "stand",
+          "label": "Standing",
+          "w": 170,
+          "h": 250,
+          "d": 342
+        }
+      ],
+      "notes": "Sandwich-style, with a PCIe 4.0 riser in the box.",
+      "src": [
+        "https://lian-li.com/product/q58/",
+        "https://techpowerup.com/review/lian-li-q58"
+      ]
+    },
+    {
+      "id": "h1-v2",
+      "name": "NZXT H1 V2",
+      "maker": "NZXT",
+      "color": "#e8e8ea",
+      "specL": 15.6,
+      "gpuMax": 324,
+      "cooler": "built-in 140 mm AIO",
+      "psu": "built-in 750 W SFX",
+      "orientations": [
+        {
+          "id": "stand",
+          "label": "Standing",
+          "w": 196,
+          "h": 405,
+          "d": 196
+        }
+      ],
+      "notes": "Comes with PSU and AIO. 15.6 L from one review, not from NZXT.",
+      "check": "volume",
+      "src": [
+        "https://www.tomshardware.com/reviews/nzxt-h1-v2",
+        "https://www.windowscentral.com/nzxt-h1-v2-review"
+      ]
+    },
+    {
+      "id": "nr200p",
+      "name": "Cooler Master NR200P V2",
+      "maker": "Cooler Master",
+      "color": "#46484d",
+      "specL": 18.25,
+      "gpuMax": 334,
+      "cooler": "67 mm",
+      "psu": "SFX / SFX-L",
+      "orientations": [
+        {
+          "id": "stand",
+          "label": "Standing",
+          "w": 185,
+          "h": 274,
+          "d": 360
+        }
+      ],
+      "notes": "Dimensions are without protrusions. Some sources list 372 x 185 x 292 mm (~20 L) with them.",
+      "check": "volume",
+      "src": [
+        "https://www.mini-itx.com/~NR200PV2-WHITE",
+        "https://www.pugetsystems.com/parts/Case/Cooler-Master-NR200P-V2-15825/"
+      ]
+    },
+    {
+      "id": "revolt3",
+      "name": "Hyte Revolt 3",
+      "maker": "Hyte",
+      "color": "#2c2c30",
+      "specL": 18.4,
+      "gpuMax": null,
+      "cooler": null,
+      "psu": "built-in SFX",
+      "orientations": [
+        {
+          "id": "stand",
+          "label": "Standing",
+          "w": 178,
+          "h": 409,
+          "d": 253
+        }
+      ],
+      "notes": "Comes with a 750 W SFX PSU.",
+      "src": [
+        "https://guru3d.com/review/hyte-revolt-chassis-review",
+        "https://hyte.com/blog/itx-cases-revolt3"
+      ]
+    },
+    {
+      "id": "z20",
+      "name": "Jonsbo Z20",
+      "maker": "Jonsbo",
+      "color": "#3a3a40",
+      "specL": 20.3,
+      "gpuMax": 363,
+      "cooler": "164 mm",
+      "psu": "ATX (max 180 mm)",
+      "orientations": [
+        {
+          "id": "stand",
+          "label": "As listed",
+          "w": 186,
+          "h": 295,
+          "d": 370
+        }
+      ],
+      "notes": "Micro-ATX. Listings disagree on which axis is which, so the orientation here is a guess. With handle and feet: 382 x 198 x 335 mm (25 L).",
+      "check": "axes",
+      "src": [
+        "https://www.computerbase.de/2024-06/jonsbo-jonsplus-z20-micro-atx-kann-auch-itx-kompakt-sein/",
+        "https://geizhals.de/jonsbo-z20-v164672.html"
+      ]
+    },
+    {
+      "id": "shift2",
+      "name": "Phanteks Evolv Shift 2",
+      "maker": "Phanteks",
+      "color": "#6b6e75",
+      "specL": 22.9,
+      "gpuMax": null,
+      "cooler": null,
+      "psu": "SFX / SFX-L",
+      "orientations": [
+        {
+          "id": "stand",
+          "label": "Standing",
+          "w": 170,
+          "h": 490,
+          "d": 274
+        }
+      ],
+      "notes": "Tall and narrow. 22.9 L includes the feet.",
+      "src": [
+        "https://www.tomshardware.com/reviews/phanteks-evolv-shift-2-review",
+        "https://techpowerup.com/review/phanteks-evolv-shift-2/single-page.html"
+      ]
+    },
+    {
+      "id": "2000d",
+      "name": "Corsair 2000D Airflow",
+      "maker": "Corsair",
+      "color": "#1f2024",
+      "specL": 24.4,
+      "gpuMax": 365,
+      "cooler": "165 mm",
+      "psu": "SFX / SFX-L",
+      "orientations": [
+        {
+          "id": "stand",
+          "label": "Standing",
+          "w": 200,
+          "h": 458,
+          "d": 271
+        }
+      ],
+      "notes": "Above your range, kept as an upper reference. Fits triple-slot GPUs and 360 mm radiators.",
+      "src": [
+        "https://www.corsair.com/newsroom/press-release/corsair-launches-2000d-series-of-mini-itx-cases",
+        "https://techpowerup.com/review/corsair-2000d-airflow"
+      ]
+    },
+    {
+      "id": "ch160",
+      "name": "DeepCool CH160",
+      "maker": "DeepCool",
+      "color": "#4b4f57",
+      "specL": 19,
+      "gpuMax": 305,
+      "cooler": "172 mm",
+      "psu": "SFX (ATX up to 230 mm GPU)",
+      "orientations": [
+        {
+          "id": "stand",
+          "label": "As listed",
+          "w": 200,
+          "h": 283.5,
+          "d": 336
+        }
+      ],
+      "notes": "Listed as 336 x 200 x 283.5 mm (L x W x H), about 19 L. Sources use different axis labels, so the orientation is a best guess. The CH160 PLUS is larger (375 x 195 x 323.5 mm) and is not this entry.",
+      "check": "axes",
+      "src": [
+        "https://www.hwcooling.net/en/deepcool-ch160-small-affordable-yet-fully-featured-review/",
+        "https://uk.deepcool.com/products/Cases/CH160-Mesh-WH-Portable-High-Airflow-mini-ITX-Case/2024/19465.shtml"
+      ]
+    },
+    {
+      "id": "v11",
+      "name": "Jonsbo V11",
+      "maker": "Jonsbo",
+      "color": "#7b7f87",
+      "specL": 13,
+      "gpuMax": 300,
+      "cooler": "70 mm",
+      "psu": "SFX (max 110 mm deep)",
+      "orientations": [
+        {
+          "id": "horizontal",
+          "label": "Horizontal",
+          "w": 170,
+          "h": 217,
+          "d": 353
+        },
+        {
+          "id": "vertical",
+          "label": "Vertical",
+          "w": 217,
+          "h": 353,
+          "d": 170
+        }
+      ],
+      "notes": "Sandwich-style tube case that can stand on its end. Retailers give 300 mm GPU length; one source says 330 mm. Out of stock at several shops.",
+      "check": "GPU length",
+      "src": [
+        "https://www.kitguru.net/blog/2021/11/27/the-new-jonsbo-v11-mini-itx-case-can-be-set-up-vertically-or-horizontally/",
+        "https://geizhals.de/jonsbo-v11-v123557.html"
+      ]
+    },
+    {
+      "id": "cerberus",
+      "name": "Sliger Cerberus",
+      "maker": "Sliger",
+      "color": "#5a5d63",
+      "specL": 19.64,
+      "gpuMax": null,
+      "cooler": null,
+      "psu": "SFX / SFX-L",
+      "orientations": [
+        {
+          "id": "stand",
+          "label": "Standing",
+          "w": 172.21,
+          "h": 319.28,
+          "d": 357.89
+        }
+      ],
+      "notes": "No longer sold since July 2025 (the Cerberus X is 23.4 L). Sliger's pages list differing depth and height, so the numbers are approximate.",
+      "check": "depth/height",
+      "src": [
+        "https://www.sliger.com/products/cases/cerberus"
+      ]
+    }
+  ]
+}

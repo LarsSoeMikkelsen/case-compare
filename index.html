@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Case compare: small PC cases in 3D</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<header>
+  <h1>Case compare</h1>
+  <p class="sub">Small PC cases at true relative size. Pick cases on the left, drag to rotate, scroll to zoom.</p>
+  <div class="controls">
+    <div class="seg" role="group" aria-label="Layout">
+      <button id="mode-side" class="on">Side by side</button>
+      <button id="mode-overlay">Overlay</button>
+    </div>
+    <div class="seg" role="group" aria-label="Camera">
+      <button data-view="iso">3D</button>
+      <button data-view="front">Front</button>
+      <button data-view="side">Side</button>
+      <button data-view="top">Top</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <aside>
+    <div class="filter">
+      <label for="maxl">Show up to <output id="maxl-out">25</output> L</label>
+      <input id="maxl" type="range" min="10" max="25" step="1" value="25">
+    </div>
+    <ul id="list"></ul>
+  </aside>
+  <section id="stage">
+    <canvas id="c"></canvas>
+    <div id="labels"></div>
+    <p id="msg" hidden></p>
+  </section>
+</main>
+
+<section id="tablewrap">
+  <table id="table">
+    <thead><tr>
+      <th>Case</th><th>Placement</th><th>W x H x D (mm)</th><th>Volume</th><th>vs reference</th>
+      <th>Footprint</th><th>GPU max</th><th>CPU cooler</th><th>PSU</th><th>Notes</th>
+    </tr></thead>
+    <tbody></tbody>
+  </table>
+</section>
+
+<footer>
+  <p>Models are boxes built from outer dimensions found in manufacturer specs and reviews, not CAD files. Sources are linked per case, and cells marked with a warning had sources that disagreed. Check the maker's page before buying.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
