@@ -956,6 +956,32 @@
     "https://www.coolermaster.com/en-global/products/nr200p-max.html",
     "https://www.coolermaster.com/en-my/products/nr200p-max.html"
    ]
+  },
+  {
+   "id": "d32-pro",
+   "name": "Jonsbo D32 PRO",
+   "maker": "Jonsbo",
+   "color": "#8e9aa8",
+   "specL": 24,
+   "gpuMax": 365,
+   "cooler": "170 mm (164 mm in B mode)",
+   "psu": "ATX / SFX-L / SFX (up to 170 mm)",
+   "mobo": "matx",
+   "orientations": [
+    {
+     "id": "stand",
+     "label": "Standing",
+     "w": 207,
+     "h": 302,
+     "d": 384
+    }
+   ],
+   "notes": "Micro-ATX tower, 24 L. Size is without feet and protrusions; with them it is 207 x 314 x 396 mm. Includes a GPU support brace. Back-connect boards need the chassis in B mode, which lowers the cooler limit to 164 mm (Intel) or 163 mm (AMD).",
+   "src": [
+    "https://www.caseking.de/en/jonsbo-d32-pro-white-pc-case-mini-case-matx-tempered-glass-white/GEJP-020.html",
+    "https://www.manualslib.de/manual/1358719/Jonsbo-D32-Pro.html?page=2",
+    "https://www.kitguru.net/components/cases/joao-silva/jonsbo-introduces-the-new-d32-matx-cases-series/"
+   ]
   }
  ]
 }
