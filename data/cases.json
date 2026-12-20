@@ -1146,6 +1146,34 @@
     "https://nzxt.com/en-intl/products/h3-flow",
     "https://www.pcgamer.com/hardware/pc-cases/nzxt-h3-flow-case-review"
    ]
+  },
+  {
+   "id": "d31",
+   "name": "Jonsbo D31 (STD / Mesh / Screen)",
+   "maker": "Jonsbo",
+   "color": "#7c8794",
+   "specL": 32,
+   "gpuMax": 400,
+   "cooler": "168 mm",
+   "psu": "ATX / SFX (up to 220 mm)",
+   "mobo": "matx",
+   "moboNote": "Also takes DTX.",
+   "orientations": [
+    {
+     "id": "stand",
+     "label": "Standing",
+     "w": 205,
+     "h": 363,
+     "d": 452
+    }
+   ],
+   "check": "volume",
+   "notes": "Micro-ATX tower, about 32 L, so well above SFF size. Retailers give 31.3 to 32 L, but the 205 x 363 x 452 mm box works out to about 33.6 L. GPU limit is 400 mm with a PSU of 140 mm or less, 360 mm with 150 to 160 mm, and 335 mm with 180 mm or more. Takes up to 360 mm radiators. Variants share the body.",
+   "src": [
+    "https://www.caseking.de/en/jonsbo-d31-matx-case-tempered-glass-white-gejb-102.html",
+    "https://overclockers.co.uk/blog/jonsbo-d31-and-d41-cases-compact-versatile-and-innovative",
+    "https://geizhals.de/jonsbo-d31-v127514.html"
+   ]
   }
  ]
 }
