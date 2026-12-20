@@ -410,6 +410,65 @@
       "src": [
         "https://www.sliger.com/products/cases/cerberus"
       ]
+    },
+    {
+      "id": "b4-matx",
+      "name": "Lian Li B4-mATX",
+      "maker": "Lian Li / Dan Cases",
+      "color": "#a9aeb8",
+      "specL": 21.3,
+      "gpuMax": 358,
+      "cooler": "360 mm AIO",
+      "psu": "ATX (max 140 mm)",
+      "orientations": [
+        {
+          "id": "stand",
+          "label": "As listed",
+          "w": 191,
+          "h": 288,
+          "d": 420
+        },
+        {
+          "id": "rotated",
+          "label": "Rotated 90 degrees (estimated)",
+          "w": 288,
+          "h": 191,
+          "d": 420
+        }
+      ],
+      "notes": "Sold as dual-orientation. The listed 420 x 191 x 288 mm multiplies to 23.1 L against the stated 21.3 L, and one shop lists a smaller depth and height, so treat the box as an upper bound. The rotated entry is the same box turned on its side, not a measurement.",
+      "check": "volume and orientation",
+      "src": [
+        "https://lian-li.com/lian-li-unveils-b4-matx/",
+        "https://www.techpowerup.com/350338/lian-li-unveils-b4-matx-dual-orientation-21-3l-chassis",
+        "https://www.kitguru.net/components/cases/james-dawson/lian-li-b4-matx-pc-case-review/"
+      ]
+    },
+    {
+      "id": "a3-matx",
+      "name": "Lian Li A3-mATX",
+      "maker": "Lian Li / Dan Cases",
+      "color": "#c4c7ce",
+      "specL": 26.3,
+      "gpuMax": null,
+      "cooler": null,
+      "psu": "ATX",
+      "orientations": [
+        {
+          "id": "stand",
+          "label": "Standing",
+          "w": 194,
+          "h": 321.5,
+          "d": 443
+        }
+      ],
+      "notes": "Above 22 L, kept because it is the usual next step up. 26.3 L is the stated inner volume; the outer box multiplies to 27.6 L and GamersNexus measured 456 x 194 x 322 mm (28.5 L) with feet and rear protrusions.",
+      "check": "volume",
+      "src": [
+        "https://lian-li.com/product/a3-matx/",
+        "https://gamersnexus.net/cases/excellent-budget-case-lian-li-dan-a3-matx-review-benchmarks",
+        "https://www.kitguru.net/components/cases/james-dawson/lian-li-x-dan-cases-a3-matx-case-review/"
+      ]
     }
   ]
 }
