@@ -469,6 +469,33 @@
         "https://gamersnexus.net/cases/excellent-budget-case-lian-li-dan-a3-matx-review-benchmarks",
         "https://www.kitguru.net/components/cases/james-dawson/lian-li-x-dan-cases-a3-matx-case-review/"
       ]
+    },
+    {
+      "id": "meshroom-s",
+      "name": "SSUPD Meshroom S (V2)",
+      "maker": "SSUPD",
+      "color": "#d3d6db",
+      "specL": 14.9,
+      "gpuMax": 332,
+      "cooler": null,
+      "psu": "SFX / SFX-L",
+      "orientations": [
+        {
+          "id": "stand",
+          "label": "Standing",
+          "w": 167,
+          "h": 362,
+          "d": 247
+        }
+      ],
+      "notes": "Dimensions are without feet (365 mm tall with them). The 14.9 L figure is SSUPD's for the V2 and matches the box. GPU limit is 332 mm in the rear vertical position, 353 mm with the optional feet; one shop lists 343 mm.",
+      "check": "GPU length",
+      "src": [
+        "https://ssupd.co/products/cases-meshroom-s-v2",
+        "https://techpowerup.com/review/ssupd-meshroom-s",
+        "https://en.overclocking.com/review-ssupd-meshroom-s/2/",
+        "https://sff.gg/cases/ssupd-meshroom-s/"
+      ]
     }
   ]
 }
