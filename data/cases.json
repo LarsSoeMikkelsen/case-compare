@@ -774,6 +774,188 @@
     "https://deepcool.com/products/Cases/CH160-PLUS-Portable-M-ATX-Compact-Case/2025/21475.shtml",
     "https://www.deepcool.com/company/pressroom/newsrelease/2025/21890.shtml"
    ]
+  },
+  {
+   "id": "tr100",
+   "name": "Thermaltake TR100",
+   "maker": "Thermaltake",
+   "color": "#7d6f8a",
+   "specL": 18.4,
+   "gpuMax": 360,
+   "cooler": "68 mm",
+   "psu": "SFX / SFX-L (up to 130 mm)",
+   "mobo": "itx",
+   "orientations": [
+    {
+     "id": "stand",
+     "label": "Standing",
+     "w": 179,
+     "h": 294,
+     "d": 391
+    }
+   ],
+   "check": "volume",
+   "notes": "Long GPU limit (360 mm, up to 70 mm wide) for its size. Thermaltake states 18.4 L, but the manual's 294 x 179 x 391 mm works out to about 20.6 L. One listing says 18.9 L for the Koralie edition. Top bracket fits a 240/280 mm radiator.",
+   "src": [
+    "https://file.thermaltake.com/file/qig/TR100_Manual.PDF",
+    "https://br.thermaltake.com/tr100-mini-tower-chassis.html",
+    "https://techpowerup.com/review/thermaltake-tr100"
+   ]
+  },
+  {
+   "id": "c6-itx",
+   "name": "Jonsbo C6-ITX",
+   "maker": "Jonsbo",
+   "color": "#b8a48e",
+   "gpuMax": 255,
+   "cooler": "170 mm",
+   "psu": "ATX (up to 140 mm)",
+   "mobo": "itx",
+   "moboNote": "Also takes Mini-DTX.",
+   "orientations": [
+    {
+     "id": "stand",
+     "label": "Standing",
+     "w": 202,
+     "h": 295.2,
+     "d": 266
+    }
+   ],
+   "check": "CPU cooler height",
+   "notes": "Takes a standard ATX PSU, which keeps cost down. Most listings say 170 mm cooler height, one says 75 mm (likely copied from the mATX C6). Retailers quote about 16 L.",
+   "src": [
+    "https://www.caseking.de/en/jonsbo-c6-itx-pc-case-mini-itx-black/GEJB-151.html",
+    "https://www.galaxus.de/en/s1/product/jonsbo-c6-itx-mini-dtx-pc-case-49694222"
+   ]
+  },
+  {
+   "id": "c6-matx",
+   "name": "Jonsbo C6 (micro-ATX)",
+   "maker": "Jonsbo",
+   "color": "#cdbfae",
+   "gpuMax": 255,
+   "cooler": "75 mm",
+   "psu": "ATX (up to 185 mm)",
+   "mobo": "matx",
+   "orientations": [
+    {
+     "id": "stand",
+     "label": "Standing",
+     "w": 202,
+     "h": 295.2,
+     "d": 266
+    }
+   ],
+   "check": "dimensions",
+   "notes": "A micro-ATX case in roughly 16 L, but the cooler limit is only 75 mm and the GPU limit drops to about 200 mm depending on the front drive or fan. Listings give the same box in different axis orders, and no volume was published.",
+   "src": [
+    "https://www.caseking.de/en/jonsbo-c6-pc-case-mini-tower-micro-atx-white/GEJB-125.html",
+    "https://www.watercoolinguk.co.uk/product/jonsbo-c6-micro-atx-case-black/"
+   ]
+  },
+  {
+   "id": "ch170-digital",
+   "name": "DeepCool CH170 DIGITAL",
+   "maker": "DeepCool",
+   "color": "#6d8795",
+   "gpuMax": 305,
+   "cooler": "172 mm",
+   "psu": "SFX / SFX-L or ATX (up to 140 mm)",
+   "mobo": "itx",
+   "orientations": [
+    {
+     "id": "stand",
+     "label": "Standing",
+     "w": 200,
+     "h": 380,
+     "d": 250
+    }
+   ],
+   "check": "axes",
+   "notes": "Vertical case with a status screen. GPU limit is 305 mm with an SFX PSU and 230 mm with an ATX PSU. DeepCool's pages list the 250 x 200 x 380 mm box in different orders, so width and depth may be swapped. No official volume; the box gives about 19 L.",
+   "src": [
+    "https://deepcool.com/products/Cases/CH170-DIGITAL-M-ITX-Case-with-Screen/2024/18891.shtml",
+    "https://www.kitguru.net/components/cases/james-dawson/deepcool-ch170-digital-sff-case-review/"
+   ]
+  },
+  {
+   "id": "sugo-14",
+   "name": "SilverStone SUGO 14",
+   "maker": "SilverStone",
+   "color": "#58606b",
+   "specL": 19.55,
+   "gpuMax": 330,
+   "cooler": "182 mm (no top fan)",
+   "psu": "up to 150 mm long",
+   "mobo": "itx",
+   "moboNote": "Also takes Mini-DTX.",
+   "orientations": [
+    {
+     "id": "stand",
+     "label": "Cube",
+     "w": 247,
+     "h": 215,
+     "d": 368
+    }
+   ],
+   "notes": "Cube case that fits a 3-slot full-length card. KitGuru found a Noctua NH-D15S marginally too wide, and a thick 240 mm AIO did not fit. 19.55 L is the stated and computed volume.",
+   "src": [
+    "https://techpowerup.com/review/silverstone-sugo-14-sff-cube",
+    "https://www.kitguru.net/components/cases/luke-hill/silverstone-sugo-14-mini-itx-cube-chassis-review/"
+   ]
+  },
+  {
+   "id": "da2-v2",
+   "name": "Streacom DA2 V2",
+   "maker": "Streacom",
+   "color": "#aab2bd",
+   "specL": 17.5,
+   "gpuMax": 330,
+   "cooler": "145 mm",
+   "psu": "SFX / ATX (ATX limits GPU to 220 mm)",
+   "mobo": "itx",
+   "moboNote": "Also takes Mini-DTX.",
+   "orientations": [
+    {
+     "id": "stand",
+     "label": "Standing",
+     "w": 180,
+     "h": 286,
+     "d": 340
+    }
+   ],
+   "check": "height",
+   "notes": "Aluminium case with a flexible internal layout. One listing gives 268 mm height instead of 286 mm. The GPU limit is 330 mm, or 220 mm with an ATX power supply.",
+   "src": [
+    "https://www.funkykit.com/reviews/streacom-da2-v2-black-itx-chassis-review/2/",
+    "https://www.watercoolinguk.co.uk/p/Streacom-DA2-V2-Mini-ITX-case-black_74181.html"
+   ]
+  },
+  {
+   "id": "nr200p-max",
+   "name": "Cooler Master NR200P MAX",
+   "maker": "Cooler Master",
+   "color": "#3f4b57",
+   "specL": 18.3,
+   "gpuMax": 336,
+   "cooler": "280 mm AIO included",
+   "psu": "850 W SFX PSU included",
+   "mobo": "itx",
+   "orientations": [
+    {
+     "id": "stand",
+     "label": "Standing",
+     "w": 185,
+     "h": 274,
+     "d": 361
+    }
+   ],
+   "check": "GPU length",
+   "notes": "The NR200P with a 280 mm AIO and 850 W SFX Gold PSU in the box. Size is without protrusions (377 x 185 x 292 mm with them). The V2 lists GPU limits from 334 to 358 mm depending on the page.",
+   "src": [
+    "https://www.coolermaster.com/en-global/products/nr200p-max.html",
+    "https://www.coolermaster.com/en-my/products/nr200p-max.html"
+   ]
   }
  ]
 }
