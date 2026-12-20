@@ -1058,6 +1058,69 @@
     "https://www.microcenter.com/quickview/687569/velkase-mini-itx-mini-tower-computer-case-black",
     "https://smallformfactor.net/forum/threads/velka-series-cases-for-ultra-compact-and-portable-desktops.9681/"
    ]
+  },
+  {
+   "id": "shift-xt",
+   "name": "Phanteks Evolv Shift XT",
+   "maker": "Phanteks",
+   "color": "#7f8c7a",
+   "gpuMax": 324,
+   "cooler": "72 mm",
+   "mobo": "itx",
+   "orientations": [
+    {
+     "id": "medium",
+     "label": "Medium (15.6 L)",
+     "w": 173,
+     "h": 244,
+     "d": 371
+    },
+    {
+     "id": "small",
+     "label": "Small (13.5 L)",
+     "w": 173,
+     "h": 211,
+     "d": 371
+    },
+    {
+     "id": "large",
+     "label": "Large (17.4 L)",
+     "w": 173,
+     "h": 272,
+     "d": 371
+    }
+   ],
+   "notes": "One case, three heights: the top section is raised to grow it from 13.5 L to 17.4 L. Pick the configuration in the placement menu. Sources differ on axis labels; 371 mm is the depth in most listings.",
+   "src": [
+    "https://phanteks.com/product/evolv-shift-xt/",
+    "https://techpowerup.com/review/phanteks-evolv-shift-xt",
+    "https://www.tomshardware.com/news/phanteks-evolv-shift-xt-expanding-itx-case"
+   ]
+  },
+  {
+   "id": "era",
+   "name": "Fractal Design Era (original)",
+   "maker": "Fractal Design",
+   "color": "#b99c78",
+   "gpuMax": 295,
+   "cooler": "120 mm (70 mm with side HDD)",
+   "mobo": "itx",
+   "moboNote": "Also takes Mini-DTX.",
+   "orientations": [
+    {
+     "id": "stand",
+     "label": "Standing",
+     "w": 166,
+     "h": 310,
+     "d": 325
+    }
+   ],
+   "check": "volume",
+   "notes": "The first Era, with aluminium and walnut. No volume is published; the 325 x 166 x 310 mm box gives about 16.7 L. Dual-slot GPUs only (up to 47 mm thick). Bottom fans can block GPU space.",
+   "src": [
+    "https://www.fractal-design.com/products/cases/era/era-itx/gold-tempered-glass/",
+    "https://www.tomshardware.com/reviews/fractal-design-era-mini-itx"
+   ]
   }
  ]
 }
