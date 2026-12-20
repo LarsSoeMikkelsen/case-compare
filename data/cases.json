@@ -496,6 +496,31 @@
         "https://en.overclocking.com/review-ssupd-meshroom-s/2/",
         "https://sff.gg/cases/ssupd-meshroom-s/"
       ]
+    },
+    {
+      "id": "h2-flow",
+      "name": "NZXT H2 Flow",
+      "maker": "NZXT",
+      "color": "#d9dadd",
+      "specL": 20.7,
+      "gpuMax": 331,
+      "cooler": "75 mm",
+      "psu": "SFX / SFX-L (max 130 mm)",
+      "orientations": [
+        {
+          "id": "stand",
+          "label": "Standing",
+          "w": 181,
+          "h": 435,
+          "d": 263
+        }
+      ],
+      "notes": "Listed as 435 x 181 x 263 mm (H x W x D), which multiplies to 20.7 L. GPU limit is 331 mm long, 65 mm thick (3-slot) and 150 mm wide, and a front AIO with a large tube cover can reduce the width.",
+      "src": [
+        "https://nzxt.com/en-intl/products/h2-flow?market=intl",
+        "https://www.kitguru.net/components/cases/james-dawson/nzxt-h2-flow-pc-case-review/",
+        "https://www.tweaktown.com/reviews/11333/nzxt-h2-flow-mini-itx-chassis/index.html"
+      ]
     }
   ]
 }
