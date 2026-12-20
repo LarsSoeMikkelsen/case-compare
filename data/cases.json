@@ -269,27 +269,27 @@
   },
   {
    "id": "z20",
-   "name": "Jonsbo Z20",
+   "name": "Jonsplus Z20 (incl. Z20 Mesh)",
    "maker": "Jonsbo",
    "color": "#3a3a40",
    "specL": 20.3,
    "gpuMax": 363,
-   "cooler": "164 mm",
+   "cooler": "164 mm (160 mm on non-mesh listings)",
    "psu": "ATX (max 180 mm)",
    "orientations": [
     {
      "id": "stand",
-     "label": "As listed",
+     "label": "Standing",
      "w": 186,
      "h": 295,
      "d": 370
     }
    ],
-   "notes": "Micro-ATX. Listings disagree on which axis is which, so the orientation here is a guess. With handle and feet: 382 x 198 x 335 mm (25 L).",
-   "check": "axes",
+   "notes": "Micro-ATX, about 20 L. The Mesh version has the same body as the plain Z20 (370 deep x 186 wide x 295 tall per Jonsbo, excluding handle and feet), with mesh panels and about 3 to 4 mm more cooler clearance. With handle and feet: 382 x 198 x 335 mm (25 L).",
    "src": [
-    "https://www.computerbase.de/2024-06/jonsbo-jonsplus-z20-micro-atx-kann-auch-itx-kompakt-sein/",
-    "https://geizhals.de/jonsbo-z20-v164672.html"
+    "https://www.jonsbo.com/en/products/Z20MESHWhite.html",
+    "https://www.caseking.de/en/jonsplus-z20-mesh-pc-case-mini-tower-micro-atx-with-carrying-handle-black/GEJP-024.html",
+    "https://www.computerbase.de/2024-06/jonsbo-jonsplus-z20-micro-atx-kann-auch-itx-kompakt-sein/"
    ],
    "mobo": "matx"
   },
