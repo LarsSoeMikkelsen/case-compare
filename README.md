@@ -6,7 +6,7 @@ A small static page for comparing small PC cases in 3D at true relative size. Pi
 - Cases that can stand or lie flat (Fractal Ridge, SilverStone RVZ03, Jonsbo V11, Lian Li B4-mATX) have a placement picker.
 - The slider hides cases above a size limit. The selection is kept in the URL hash, so a link shares a comparison.
 
-Cases left out because they are smaller than the A4-H2O: FormD T1 (~10 L) and Louqe Ghost S1 (8.3 L).
+Cases are listed from about 7 L (DAN A4-SFX) up to 30 L. Use the size slider and the motherboard filter to narrow them.
 
 The models are plain boxes built from outer dimensions, not CAD files. Every case links to the pages its numbers came from, and a warning marks values where sources disagreed.
 
@@ -20,4 +20,4 @@ then open http://localhost:8000. three.js loads from the jsDelivr CDN, so the fi
 
 ## Add or fix a case
 
-Edit `data/cases.json`. Dimensions are in mm: `w` left-right, `h` up, `d` front-back, per orientation. Give `specL` only when the maker states a volume; otherwise it is computed from the box.
+Edit `data/cases.json`. Dimensions are in mm: `w` left-right, `h` up, `d` front-back, per orientation. Give `mobo` as the largest board it takes: `itx`, `matx` or `atx` (a case that takes mATX also takes ITX). Add `moboNote` for extras such as Mini-DTX. Give `specL` only when the maker states a volume; otherwise it is computed from the box.

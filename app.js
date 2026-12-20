@@ -11,6 +11,7 @@ const state = {
   sel: new Map(), // case id -> orientation id
   mode: 'side',   // 'side' | 'overlay'
   maxL: 30,
+  mobo: 'itx',
 };
 
 // ---------- data helpers ----------
@@ -18,6 +19,10 @@ const orient = (c, id) => c.orientations.find((o) => o.id === id) || c.orientati
 const boxL = (o) => (o.w * o.h * o.d) / 1e6;
 const volume = (c, o) => (c.specL != null ? c.specL : boxL(o));
 const fmtL = (c, o) => (c.specL != null ? '' : '~') + volume(c, o).toFixed(1) + ' L';
+const MOBO_RANK = { itx: 0, matx: 1, atx: 2 };
+const MOBO_LABEL = { itx: 'ITX', matx: 'mATX', atx: 'ATX' };
+const moboOf = (c) => c.mobo || 'itx';
+const fitsBoard = (c) => MOBO_RANK[moboOf(c)] >= MOBO_RANK[state.mobo];
 const refCase = () => state.cases.find((c) => c.ref);
 
 // ---------- three.js scene ----------
@@ -162,7 +167,7 @@ function renderList() {
   const sorted = [...state.cases].sort((a, b) => volume(a, a.orientations[0]) - volume(b, b.orientations[0]));
   for (const c of sorted) {
     const o0 = c.orientations[0];
-    if (volume(c, o0) > state.maxL && !state.sel.has(c.id)) continue;
+    if ((volume(c, o0) > state.maxL || !fitsBoard(c)) && !state.sel.has(c.id)) continue;
     const li = document.createElement('li');
     if (c.ref) li.classList.add('ref');
     if (!state.sel.has(c.id)) li.classList.add('off');
@@ -191,6 +196,13 @@ function renderList() {
     vol.className = 'vol';
     vol.textContent = fmtL(c, o0);
 
+    const mb = document.createElement('span');
+    mb.className = 'mb' + (fitsBoard(c) ? '' : ' bad');
+    mb.textContent = MOBO_LABEL[moboOf(c)];
+    mb.title = fitsBoard(c) ? 'Largest board: ' + MOBO_LABEL[moboOf(c)] + (c.moboNote ? '. ' + c.moboNote : '')
+      : 'Does not take ' + MOBO_LABEL[state.mobo] + ' boards (largest: ' + MOBO_LABEL[moboOf(c)] + ')';
+    name.append(' ', mb);
+
     li.append(cb, name, vol);
 
     if (c.orientations.length > 1) {
@@ -213,10 +225,16 @@ function renderList() {
     }
     ul.appendChild(li);
   }
+  if (!ul.children.length) {
+    const li = document.createElement('li');
+    li.className = 'empty';
+    li.textContent = 'No cases up to ' + state.maxL + ' L take ' + MOBO_LABEL[state.mobo] + ' boards. Raise the size limit or pick a smaller board.';
+    ul.appendChild(li);
+  }
 }
 
 // ---------- table ----------
-const COLS = ['Case', 'Placement', 'W x H x D (mm)', 'Volume', 'vs reference', 'Footprint', 'GPU max', 'CPU cooler', 'PSU', 'Notes'];
+const COLS = ['Case', 'Placement', 'W x H x D (mm)', 'Volume', 'vs reference', 'Footprint', 'GPU max', 'CPU cooler', 'PSU', 'Board', 'Notes'];
 function cell(tr, text, cls) {
   const td = document.createElement('td');
   if (cls) td.className = cls;
@@ -261,6 +279,7 @@ function renderTable(items) {
     cell(tr, c.gpuMax ? c.gpuMax + ' mm' : 'n/a', 'num');
     cell(tr, c.cooler || 'n/a');
     cell(tr, c.psu || 'n/a');
+    cell(tr, MOBO_LABEL[moboOf(c)] + (c.moboNote ? ' (' + c.moboNote.replace(/\.$/, '') + ')' : ''));
 
     const notes = cell(tr, c.notes + ' ', 'notes');
     (c.src || []).forEach((u, i) => {
@@ -278,13 +297,16 @@ function renderTable(items) {
 // ---------- URL hash ----------
 function writeHash() {
   const sel = [...state.sel].map(([id, o]) => id + ':' + o).join(',');
-  const h = new URLSearchParams({ sel, mode: state.mode }).toString();
+  const q = { sel, mode: state.mode };
+  if (state.mobo !== 'itx') q.mobo = state.mobo;
+  const h = new URLSearchParams(q).toString();
   history.replaceState(null, '', '#' + h);
 }
 
 function readHash() {
   const p = new URLSearchParams(location.hash.slice(1));
   if (p.get('mode') === 'overlay') state.mode = 'overlay';
+  if (p.get('mobo') in MOBO_RANK) state.mobo = p.get('mobo');
   const raw = p.has('sel') ? p.get('sel') : DEFAULTS.join(',');
   for (const part of raw.split(',')) {
     const [id, o] = part.split(':');
@@ -305,6 +327,13 @@ $('#mode-overlay').addEventListener('click', () => setMode('overlay'));
 document.querySelectorAll('[data-view]').forEach((b) =>
   b.addEventListener('click', () => fitCamera(b.dataset.view))
 );
+function setMobo(m) {
+  state.mobo = m;
+  document.querySelectorAll('#mobo button').forEach((b) => b.classList.toggle('on', b.dataset.mobo === m));
+  renderList();
+  writeHash();
+}
+document.querySelectorAll('#mobo button').forEach((b) => b.addEventListener('click', () => setMobo(b.dataset.mobo)));
 $('#maxl').addEventListener('input', (e) => {
   state.maxL = Number(e.target.value);
   $('#maxl-out').textContent = state.maxL;
@@ -324,6 +353,7 @@ async function init() {
     return;
   }
   readHash();
+  document.querySelectorAll('#mobo button').forEach((b) => b.classList.toggle('on', b.dataset.mobo === state.mobo));
   $('#mode-side').classList.toggle('on', state.mode === 'side');
   $('#mode-overlay').classList.toggle('on', state.mode === 'overlay');
   renderList();

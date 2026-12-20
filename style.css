@@ -21,6 +21,12 @@ aside { border-right:1px solid var(--line); overflow:auto; background:var(--pane
 #list .name { font-weight:600; cursor:pointer; }
 #list .vol { color:var(--mute); font-variant-numeric:tabular-nums; }
 #list select { grid-column:2 / 4; background:var(--bg); color:var(--text); border:1px solid var(--line); border-radius:6px; padding:3px 6px; font:inherit; }
+#list .mb { font-size:11px; font-weight:400; color:var(--mute); border:1px solid var(--line); border-radius:10px; padding:0 6px; margin-left:4px; }
+#list .mb.bad { color:var(--warn); border-color:var(--warn); }
+#list li.empty { display:block; color:var(--mute); }
+.filter small { color:var(--mute); line-height:1.35; }
+.filter .seg { width:100%; }
+.filter .seg button { flex:1; }
 #list li.off .name, #list li.off .vol { color:var(--mute); font-weight:400; }
 #stage { position:relative; overflow:hidden; }
 #c { width:100%; height:100%; display:block; }

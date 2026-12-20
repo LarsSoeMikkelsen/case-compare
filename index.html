@@ -34,6 +34,15 @@
 <main>
   <aside>
     <div class="filter">
+      <span id="mobo-label">Motherboard fits</span>
+      <div class="seg" id="mobo" role="group" aria-labelledby="mobo-label">
+        <button data-mobo="itx" class="on">Mini-ITX</button>
+        <button data-mobo="matx">Micro-ATX</button>
+        <button data-mobo="atx">ATX</button>
+      </div>
+      <small id="mobo-hint">Shows cases that take at least this board size. Mini-ITX fits every case.</small>
+    </div>
+    <div class="filter">
       <label for="maxl">Show up to <output id="maxl-out">30</output> L</label>
       <input id="maxl" type="range" min="10" max="30" step="1" value="30">
     </div>
@@ -50,7 +59,7 @@
   <table id="table">
     <thead><tr>
       <th>Case</th><th>Placement</th><th>W x H x D (mm)</th><th>Volume</th><th>vs reference</th>
-      <th>Footprint</th><th>GPU max</th><th>CPU cooler</th><th>PSU</th><th>Notes</th>
+      <th>Footprint</th><th>GPU max</th><th>CPU cooler</th><th>PSU</th><th>Board</th><th>Notes</th>
     </tr></thead>
     <tbody></tbody>
   </table>
