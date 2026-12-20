@@ -10,7 +10,7 @@ const state = {
   cases: [],
   sel: new Map(), // case id -> orientation id
   mode: 'side',   // 'side' | 'overlay'
-  maxL: 30,
+  maxL: 40,
   mobo: 'itx',
 };
 

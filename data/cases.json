@@ -1121,6 +1121,31 @@
     "https://www.fractal-design.com/products/cases/era/era-itx/gold-tempered-glass/",
     "https://www.tomshardware.com/reviews/fractal-design-era-mini-itx"
    ]
+  },
+  {
+   "id": "h3-flow",
+   "name": "NZXT H3 Flow",
+   "maker": "NZXT",
+   "color": "#a9b3bf",
+   "specL": 35.0,
+   "gpuMax": 377,
+   "cooler": "170 mm",
+   "mobo": "matx",
+   "orientations": [
+    {
+     "id": "stand",
+     "label": "Standing",
+     "w": 225,
+     "h": 400,
+     "d": 389
+    }
+   ],
+   "check": "axes",
+   "notes": "Micro-ATX mini tower, 35 L, so well outside SFF territory. Takes back-connect boards and up to a 280 mm front radiator. No vertical GPU mounting (only 4 slot brackets). Retailers list height and depth in different orders.",
+   "src": [
+    "https://nzxt.com/en-intl/products/h3-flow",
+    "https://www.pcgamer.com/hardware/pc-cases/nzxt-h3-flow-case-review"
+   ]
   }
  ]
 }

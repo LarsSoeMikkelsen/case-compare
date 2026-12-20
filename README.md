@@ -6,7 +6,7 @@ A small static page for comparing small PC cases in 3D at true relative size. Pi
 - Cases that can stand or lie flat (Fractal Ridge, SilverStone RVZ03, Jonsbo V11, Lian Li B4-mATX) have a placement picker.
 - The slider hides cases above a size limit. The selection is kept in the URL hash, so a link shares a comparison.
 
-Cases are listed from about 4 L (Velkase Velka 3) up to 30 L. Use the size slider and the motherboard filter to narrow them.
+Cases are listed from about 4 L (Velkase Velka 3) up to 35 L. Use the size slider and the motherboard filter to narrow them.
 
 The models are plain boxes built from outer dimensions, not CAD files. Every case links to the pages its numbers came from, and a warning marks values where sources disagreed.
 
