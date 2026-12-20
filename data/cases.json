@@ -422,21 +422,21 @@
       "psu": "ATX (max 140 mm)",
       "orientations": [
         {
-          "id": "stand",
-          "label": "As listed",
+          "id": "vertical",
+          "label": "Vertical (front on top)",
+          "w": 191,
+          "h": 420,
+          "d": 288
+        },
+        {
+          "id": "horizontal",
+          "label": "Horizontal (as listed)",
           "w": 191,
           "h": 288,
           "d": 420
-        },
-        {
-          "id": "rotated",
-          "label": "Rotated 90 degrees (estimated)",
-          "w": 288,
-          "h": 191,
-          "d": 420
         }
       ],
-      "notes": "Sold as dual-orientation. The listed 420 x 191 x 288 mm multiplies to 23.1 L against the stated 21.3 L, and one shop lists a smaller depth and height, so treat the box as an upper bound. The rotated entry is the same box turned on its side, not a measurement.",
+      "notes": "Dual-orientation, meant to be used vertically with the front panel on top. The vertical entry is the listed 420 x 191 x 288 mm (D x W x H) turned so the 420 mm depth points up; it is derived from the listing, not a separate measurement. The box multiplies to 23.1 L against the stated 21.3 L, and one shop lists a smaller depth and height, so treat it as an upper bound.",
       "check": "volume and orientation",
       "src": [
         "https://lian-li.com/lian-li-unveils-b4-matx/",
