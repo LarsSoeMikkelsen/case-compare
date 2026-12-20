@@ -982,6 +982,82 @@
     "https://www.manualslib.de/manual/1358719/Jonsbo-D32-Pro.html?page=2",
     "https://www.kitguru.net/components/cases/joao-silva/jonsbo-introduces-the-new-d32-matx-cases-series/"
    ]
+  },
+  {
+   "id": "velka-3",
+   "name": "Velkase Velka 3 (rev 3.0)",
+   "maker": "Velkase",
+   "color": "#9a8f86",
+   "specL": 3.99,
+   "gpuMax": 170,
+   "psu": "Flex ATX",
+   "mobo": "itx",
+   "orientations": [
+    {
+     "id": "stand",
+     "label": "Standing",
+     "w": 184,
+     "h": 219,
+     "d": 99
+    }
+   ],
+   "check": "revision",
+   "notes": "Under 4 L, the smallest case in the list. Short GPUs only (about 17 cm). Size is without the optional stand. Older revisions differ slightly.",
+   "src": [
+    "https://smallformfactor.net/forum/threads/velka-series-cases-for-ultra-compact-and-portable-desktops.9681/",
+    "https://cdn.shopify.com/s/files/1/0623/9725/1797/files/vk3_r30_manual_5oct23.pdf"
+   ]
+  },
+  {
+   "id": "velka-5",
+   "name": "Velkase Velka 5 (rev 3.0)",
+   "maker": "Velkase",
+   "color": "#b0a79d",
+   "specL": 5.14,
+   "gpuMax": 270,
+   "psu": "Flex ATX",
+   "mobo": "itx",
+   "orientations": [
+    {
+     "id": "stand",
+     "label": "Standing",
+     "w": 178,
+     "h": 283,
+     "d": 102
+    }
+   ],
+   "check": "revision",
+   "notes": "Slim tower, 5.14 L external without the stand (the stand adds about 0.8 L). GPU up to about 27 cm.",
+   "src": [
+    "https://smallformfactor.net/forum/threads/velka-series-cases-for-ultra-compact-and-portable-desktops.9681/",
+    "https://cdn.shopify.com/s/files/1/0623/9725/1797/files/vk5_r30_manual_6oct23.pdf"
+   ]
+  },
+  {
+   "id": "velka-7",
+   "name": "Velkase Velka 7 (rev 3.0)",
+   "maker": "Velkase",
+   "color": "#c4baae",
+   "specL": 6.22,
+   "gpuMax": 290,
+   "psu": "SFX / SFX-L",
+   "mobo": "itx",
+   "orientations": [
+    {
+     "id": "stand",
+     "label": "Standing",
+     "w": 178,
+     "h": 304,
+     "d": 115
+    }
+   ],
+   "check": "GPU length",
+   "notes": "Takes an SFX PSU and GPUs up to 290 mm with internal display extensions (265 mm with the 36 mm setting). Height is 348 mm with the stand. Rev 2.0 was 177 x 111 x 303 mm. Micro Center lists a different depth, probably including the stand.",
+   "src": [
+    "https://cdn.shopify.com/s/files/1/0623/9725/1797/files/vk7_r30_manual_6oct23.pdf",
+    "https://www.microcenter.com/quickview/687569/velkase-mini-itx-mini-tower-computer-case-black",
+    "https://smallformfactor.net/forum/threads/velka-series-cases-for-ultra-compact-and-portable-desktops.9681/"
+   ]
   }
  ]
 }
